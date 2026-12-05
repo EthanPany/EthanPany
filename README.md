@@ -1,54 +1,51 @@
-## Hi there 👋
+## Hi there 👋 I'm Ethan (Yiyang Pan)
+
+CS student building small tools that make everyday computing nicer, and doing research on LLM behavior and human–AI interaction.
+🌐 [about.ethanpan.me](https://about.ethanpan.me)
 
 for freelance work? do reach, [email](mailto:pyy122759996@gmail.com) :)
 
-### 📊 this week i spent my time on:
+### 🛠️ things i made
 
-<!--START_SECTION:waka-->
+| project | what it does |
+|---|---|
+| [samsung-display-mate](https://github.com/EthanPany/samsung-display-mate) | control the real brightness and volume of Samsung monitors from macOS |
+| [thermal-mcp](https://github.com/EthanPany/thermal-mcp) | print beautiful HTML & Markdown on a $30 thermal receipt printer |
+| [claude-code-auto-compact](https://github.com/EthanPany/claude-code-auto-compact) | keep Claude Code context windows small and cheap automatically |
+| [paperpaper-wallpaper-app](https://github.com/EthanPany/paperpaper-wallpaper-app) | macOS wallpaper rotation with local AI captions |
+| [astro-llm](https://github.com/EthanPany/astro-llm) | 大模型黄历 — the LLM almanac: which model to use today |
+| [YouTube-Danmaku-Overlay](https://github.com/EthanPany/YouTube-Danmaku-Overlay-Chrome-Extension) | Bilibili danmaku synced over YouTube videos |
+| [human-human-interaction-lab](https://github.com/EthanPany/human-human-interaction-lab) | Cal Hacks 13: your phone as a live name badge |
 
-```txt
-JavaScript   1 hr 32 mins          ██████████░░░░░░░░░░░░░░░   40.05 %
-Other        37 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.25 %
-TypeScript   33 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.68 %
-Java         24 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.72 %
-Text         18 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 %
-```
+### 📈 activity
 
-<!--END_SECTION:waka-->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="./profile-3d-contrib/profile-gitblue.svg" alt="3D contribution calendar" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile details" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="32%" alt="Repos per language" />
+  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="32%" alt="Most commit language" />
+  <img src="./profile-summary-card-output/github/4-productive-time.svg" width="32%" alt="Productive time" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <img src="./assets/snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+---
 
 if you like what i do, maybe consider buying me a ☕️/🎾/⛵️/🎬🎫/🏃👟/🌌🔭/🚵‍♂️🚴/⛷️🏂/🎮💿/🏎️🎫/✈️🎫/🚇🎫/🚀👀/🎭🎫/ 👉👈
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-☕-orange?style=for-the-badge&logo=buy-me-a-coffee)](https://www.buymeacoffee.com/epan)
 
-### 📈 my github stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EthanPany&show_icons=true&theme=default&count_private=true&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EthanPany&layout=compact&theme=default&langs_count=10&hide=html,css" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EthanPany&theme=default" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EthanPany&theme=default" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EthanPany&theme=default" alt="Most Commit Language" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EthanPany&theme=default" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EthanPany&theme=default&utcOffset=8" alt="Productive Time" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EthanPany&theme=github-light&hide_border=true" alt="Activity Graph" />
-</p>
-
-### 🏆 github trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=EthanPany&theme=flat&no-frame=true&row=2&column=4" alt="GitHub Trophies" />
-</p>
+<sub>graphs are generated daily by GitHub Actions in this repo — no external services.</sub>
